@@ -6,7 +6,7 @@ Here you can see an incomplete diagram of the modules and their dependencies in 
 ![Module dependencies](images/architecture&#32;modules.png)
 
 `app` is a special module, which combines all other modules into the final Android application.  
-`news`, `course` and `calendar` are feature modules, i.e. each on is focused on one specific feature of the app. They can depend on each other, e.g. `calendar` depends on `course`.  
+`news`, `course` and `calendar` are feature modules, i.e. each one is focused on one specific feature of the app. They can depend on each other, e.g. `calendar` depends on `course`.  
 `core` defines app-wide base classes like `BaseFragment`, `BaseUseCase` and `Repository`, as well as utility methods (`LiveDataUtils`, etc.).
 
 
