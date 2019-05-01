@@ -59,7 +59,7 @@ val article: LiveData<Article> = articleResult.data
 ```
 > **Note:** You can ignore `LiveData` (and `Observable`) for now. Just imagine there being `Result<Article>` instead of `LiveData<Result<Article>>`.
 
-`GetArticleUseCase("1").asLiveData()` calls `GetArticleUseCase` with `"1"` as the article id (this will of course be changed to the article selected by the user later on). `.asLiveData()` convers an `Observable` to `LiveData`. More on that later on.
+`GetArticleUseCase("1").asLiveData()` calls `GetArticleUseCase` with `"1"` as the article id (this will of course be changed to the article selected by the user later on). `.asLiveData()` converts an `Observable` to `LiveData`. More on that later on.
 
 But what is `Result<Article>`? `Result` is defined in the core module and can be one of three different states which are self-explanatory:  
 ```kotlin
